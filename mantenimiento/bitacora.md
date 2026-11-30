@@ -78,3 +78,30 @@ Madrid. Formato: qué se revisó · qué se cambió · resultado de `npm run che
 2. Logo oficial en SVG · retrato · fotos reales de obra.
 3. Fichas de Navalcarnero y de 2,29 MW: confirmar el papel de David.
 4. Revisión legal por la gestoría · confirmar el proveedor del formulario.
+
+---
+
+## 2026-11-30 20:47 · Zona de trabajo, fichas confirmadas e incidencias falsas
+
+**Revisado**
+- `mantenimiento/incidencias.md`: la entrada del 2026-11-23 eran falsos errores de lychee
+  por la falta de `--root-dir`, ya corregida el 2026-11-23 (commit e39c392). La revisión
+  semanal del 2026-11-30 terminó sin incidencias. **Resuelto**: se borran esas incidencias falsas.
+
+**Cambiado** (a petición de David; también en `material/contenido-web.md`)
+- Zona de trabajo: solo la **Comunidad de Madrid**. Se quitan Castilla y León y
+  Castilla-La Mancha del subtítulo de portada, de «Sobre mí», de servicios, de contacto,
+  del pie, de las meta descripciones de inicio y contacto y de `areaServed` en los
+  datos estructurados. Actualizado en CLAUDE.md.
+- Ficha de Navalcarnero: cliente «Empresa de servicios (contrato marco)», nueva Solución
+  y Resultado («Proyecto entregado en julio de 2026…»). Sin [PENDIENTE].
+- Ficha de 2,29 MW: nueva Solución («Apertura, tramitación y gestión… de principio a fin»)
+  y Resultado con «Expediente gestionado hasta su finalización». Sin [PENDIENTE].
+
+**Comprobaciones**
+- `npm run check`: ✓ · `npm run build`: ✓
+
+**Pendientes**
+1. NIF y domicilio profesional.
+2. Logo oficial en SVG · retrato · fotos reales de obra.
+3. Revisión legal por la gestoría · confirmar el proveedor del formulario.

@@ -14,7 +14,7 @@
 - **Logo:** monograma «DCM» con trazos y nodos de circuito, en azul marino y gris (como en su tarjeta de visita). Archivo: `material/logo-dcm.svg` [PENDIENTE: logo en SVG, o PNG con fondo transparente]. En modo oscuro se usa una versión clara del logo.
 - **Tono:** profesional y claro. Se tutea al visitante. Se cita la norma (REBT, RD 346/2011…) cuando da confianza, sin tecnicismos de relleno.
 - **Público:** particulares, comercios y hostelería, naves industriales e instaladores.
-- **Zona de trabajo:** Comunidad de Madrid, Castilla y León y Castilla-La Mancha.
+- **Zona de trabajo:** Comunidad de Madrid.
 - **Idiomas de la web:** solo español.
 
 ## 1. Propuesta de valor
@@ -23,7 +23,7 @@
 
 **Alternativa:** Tu instalación, proyectada y legalizada por un ingeniero colegiado.
 
-**Subtítulo:** Baja y media tensión, ICT, fotovoltaica, licencias de actividad y eficiencia energética para particulares, comercios, hostelería, naves e instaladores en Madrid, Castilla y León y Castilla-La Mancha.
+**Subtítulo:** Baja y media tensión, ICT, fotovoltaica, licencias de actividad y eficiencia energética para particulares, comercios, hostelería, naves e instaladores en la Comunidad de Madrid.
 
 **Franja de confianza (bajo el titular):**
 
@@ -40,7 +40,7 @@ Soy David Clemente Martín, ingeniero de Telecomunicación por ICAI (Universidad
 
 Antes de establecerme por mi cuenta trabajé en Iberdrola, en calidad del negocio de distribución eléctrica y en analítica de datos, y fui controlador de tránsito aéreo en ENAIRE. De esas etapas me traigo dos cosas: sé cómo trabaja una distribuidora por dentro y sé que un procedimiento bien hecho evita sorpresas.
 
-Trabajo con particulares, comercios, hostelería, naves industriales e instaladores en la Comunidad de Madrid, Castilla y León y Castilla-La Mancha. Me encargo del proyecto y de su tramitación con el colegio, la distribuidora y el ayuntamiento, y te explico cada paso con claridad.
+Trabajo con particulares, comercios, hostelería, naves industriales e instaladores en la Comunidad de Madrid. Me encargo del proyecto y de su tramitación con el colegio, la distribuidora y el ayuntamiento, y te explico cada paso con claridad.
 
 ## 3. Servicios
 
@@ -110,14 +110,14 @@ enlace: ""
 destacado: false
 ---
 Reto: Conseguir punto de conexión a la red de i-DE para un ámbito urbanístico en Madrid que necesita 2,29 MW a 15 kV.
-Solución: Apertura y tramitación del expediente de nuevo suministro ante i-DE.
-Resultado: En agosto de 2026, i-DE emitió su propuesta previa con 2.288,12 kW concedidos a 15 kV y una previsión orientativa de dos centros de transformación, con 1.075 kVA de transformación mínima.
+Solución: Apertura, tramitación y gestión del expediente de nuevo suministro ante i-DE, de principio a fin.
+Resultado: Expediente gestionado hasta su finalización. En agosto de 2026, i-DE emitió su propuesta previa con 2.288,12 kW concedidos a 15 kV y una previsión orientativa de dos centros de transformación, con 1.075 kVA de transformación mínima.
 ```
 
 ```markdown
 ---
 titulo: Soterramiento de una línea aérea de baja tensión en Navalcarnero
-cliente: Cliente privado (confidencial)
+cliente: Empresa de servicios (contrato marco)
 fecha: 2026-07
 categoria: Baja Tensión
 etiquetas: [baja-tension, redes-de-distribucion, soterramiento, i-de]
@@ -125,8 +125,8 @@ enlace: ""
 destacado: false
 ---
 Reto: Sustituir un tramo de línea aérea de baja tensión de la red de i-DE por un tramo subterráneo en una calle de Navalcarnero (Madrid).
-Solución: [PENDIENTE: papel de David; el proyecto lo firma otro técnico] Proyecto del nuevo tramo subterráneo y de la transición aéreo-subterránea, con empalme termorretráctil en cable de aluminio de 3x240+1x150 mm², y desmontaje del tramo aéreo existente.
-Resultado: Proyecto firmado en julio de 2026 para el expediente de i-DE.
+Solución: Redacción del proyecto dentro de un contrato marco de colaboración con una empresa de servicios: nuevo tramo subterráneo y transición aéreo-subterránea, con empalme termorretráctil en cable de aluminio de 3x240+1x150 mm², y desmontaje del tramo aéreo existente.
+Resultado: Proyecto entregado en julio de 2026 para el expediente de i-DE.
 ```
 
 ```markdown
@@ -191,7 +191,7 @@ Ninguno por ahora. No se muestra la sección hasta que haya testimonios reales c
 - Teléfono: 614 128 169 (enlace `tel:+34614128169`)
 - Email: dcmtecnico17@gmail.com
 - LinkedIn: [PENDIENTE: URL exacta del perfil]
-- Zona: Comunidad de Madrid, Castilla y León y Castilla-La Mancha
+- Zona: Comunidad de Madrid
 
 **Formulario:** nombre, email, teléfono (opcional), tipo de proyecto (desplegable con los 6 servicios + «Otro»), municipio, mensaje y casilla de aceptación de la política de privacidad.
 
@@ -209,11 +209,11 @@ Ninguno por ahora. No se muestra la sección hasta que haya testimonios reales c
 
 | Página | Título SEO (≤ 60) | Meta descripción (≤ 155) |
 | --- | --- | --- |
-| Inicio | Proyectos eléctricos, ICT y licencias en Madrid \| DCM | Ingeniero colegiado: proyectos de baja y media tensión, ICT, fotovoltaica, licencias de actividad y certificados energéticos en Madrid y alrededores. |
+| Inicio | Proyectos eléctricos, ICT y licencias en Madrid \| DCM | Ingeniero colegiado: proyectos de baja y media tensión, ICT, fotovoltaica, licencias de actividad y certificados energéticos en la Comunidad de Madrid. |
 | Servicios | Baja y media tensión, ICT y fotovoltaica \| DCM | Proyectos y visado de baja y media tensión, centros de transformación, fotovoltaica, ICT, licencias de actividad y eficiencia energética. |
 | Proyectos | Proyectos de electricidad e ICT en Madrid \| DCM | Casos reales de baja y media tensión, ICT y garajes en Madrid, con su reto, su solución y su resultado. Proyectos visados por el COITT. |
 | Sobre mí | David Clemente Martín, ingeniero colegiado \| DCM | Ingeniero de Telecomunicación por ICAI, colegiado en el COITT y el COIT. Proyectos eléctricos y de telecomunicaciones desde 2023. |
-| Contacto | Pide presupuesto para tu proyecto \| DCM | Cuéntame tu proyecto eléctrico, de ICT o de licencia de actividad. Trabajo en Madrid, Castilla y León y Castilla-La Mancha. Tel. 614 128 169. |
+| Contacto | Pide presupuesto para tu proyecto \| DCM | Cuéntame tu proyecto eléctrico, de ICT o de licencia de actividad. Trabajo en toda la Comunidad de Madrid. Tel. 614 128 169. |
 | Aviso legal | Aviso legal \| DCM | Datos identificativos del titular de esta web y condiciones de uso, conforme al artículo 10 de la LSSI-CE. |
 | Política de privacidad | Política de privacidad \| DCM | Cómo se tratan los datos que envías por el formulario de contacto y cómo ejercer tus derechos según el RGPD. |
 
@@ -260,7 +260,7 @@ Colores tomados del logo de la tarjeta (azul marino y gris de los nodos de circu
 3. URL exacta del perfil de LinkedIn.
 4. Logo en SVG, o PNG con fondo transparente.
 5. Imágenes para las fichas: fotos de obra o de equipos sin datos personales, matrículas ni direcciones visibles.
-6. Ficha de Navalcarnero: el proyecto lo firma otro técnico. Confirmar el papel de David o quitar la ficha.
-7. Ficha de 2,29 MW: confirmar que la apertura y tramitación del expediente ante i-DE fue suya.
+6. ~~Ficha de Navalcarnero: confirmar el papel de David.~~ Resuelto el 2026-11-30: proyecto redactado dentro de un contrato marco con una empresa de servicios.
+7. ~~Ficha de 2,29 MW: confirmar la tramitación.~~ Resuelto el 2026-11-30: expediente gestionado por David de principio a fin.
 8. Si algún cliente da permiso para aparecer con su nombre, sustituir «(confidencial)».
 9. Revisar aviso legal y política de privacidad con la gestoría antes de publicarlos.

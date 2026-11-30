@@ -105,7 +105,7 @@ Resultado: …
 - **Tono**: profesional y claro. Se **tutea** al visitante. Se cita la norma (REBT,
   ITC-BT-xx, RD 346/2011…) cuando da confianza, sin tecnicismos de relleno.
 - **Público**: particulares, comercios y hostelería, naves industriales e instaladores.
-- **Zona**: Comunidad de Madrid, Castilla y León y Castilla-La Mancha.
+- **Zona**: solo la Comunidad de Madrid (desde el 2026-11-30, a petición de David).
 - Cifras con formato español: `100,96 kW`, `2.400 m²`. Fechas: «abril de 2026».
 - Clientes y direcciones exactas, anonimizados salvo permiso expreso.
 - Colores (tokens en `src/styles/global.css`): azul DCM `#112E4E`, gris circuito

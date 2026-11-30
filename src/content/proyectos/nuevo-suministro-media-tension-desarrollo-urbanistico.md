@@ -13,6 +13,6 @@ imagenes:
 ---
 Reto: Conseguir punto de conexión a la red de i-DE para un ámbito urbanístico en Madrid que necesita 2,29 MW a 15 kV.
 
-Solución: Apertura y tramitación del expediente de nuevo suministro ante i-DE. [PENDIENTE: confirmar que la apertura y tramitación del expediente ante i-DE fue de David]
+Solución: Apertura, tramitación y gestión del expediente de nuevo suministro ante i-DE, de principio a fin.
 
-Resultado: En agosto de 2026, i-DE emitió su propuesta previa con 2.288,12 kW concedidos a 15 kV y una previsión orientativa de dos centros de transformación, con 1.075 kVA de transformación mínima.
+Resultado: Expediente gestionado hasta su finalización. En agosto de 2026, i-DE emitió su propuesta previa con 2.288,12 kW concedidos a 15 kV y una previsión orientativa de dos centros de transformación, con 1.075 kVA de transformación mínima.

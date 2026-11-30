@@ -13,8 +13,8 @@ export const SITIO = {
   telefono: '614 128 169',
   telefonoEnlace: 'tel:+34614128169',
   ciudad: 'Madrid',
-  zona: 'Comunidad de Madrid, Castilla y León y Castilla-La Mancha',
-  zonaLista: ['Comunidad de Madrid', 'Castilla y León', 'Castilla-La Mancha'],
+  zona: 'Comunidad de Madrid',
+  zonaLista: ['Comunidad de Madrid'],
   colegiacion: {
     coitt: '16.980',
     coit: 'C21748',
@@ -31,7 +31,7 @@ export const SITIO = {
 export const PORTADA = {
   titular: 'Proyectos eléctricos y de telecomunicaciones, del cálculo al visado.',
   subtitulo:
-    'Baja y media tensión, ICT, fotovoltaica, licencias de actividad y eficiencia energética para particulares, comercios, hostelería, naves e instaladores en Madrid, Castilla y León y Castilla-La Mancha.',
+    'Baja y media tensión, ICT, fotovoltaica, licencias de actividad y eficiencia energética para particulares, comercios, hostelería, naves e instaladores en la Comunidad de Madrid.',
   confianza: [
     'Ingeniero colegiado · COITT n.º 16.980 y COIT',
     'Proyectos visados y verificados por el COITT',
@@ -52,7 +52,7 @@ export const PUBLICO =
 
 export const SOBRE_MI = [
   'Soy David Clemente Martín, ingeniero de Telecomunicación por ICAI (Universidad Pontificia Comillas) y colegiado en el COITT (n.º 16.980) y en el COIT. Desde 2023 trabajo como autónomo redactando y visando proyectos de baja tensión, infraestructuras comunes de telecomunicación (ICT), licencias de actividad y certificados de eficiencia energética.',
-  'Trabajo con particulares, comercios, hostelería, naves industriales e instaladores en la Comunidad de Madrid, Castilla y León y Castilla-La Mancha. Me encargo del proyecto y de su tramitación con el colegio, la distribuidora y el ayuntamiento, y te explico cada paso con claridad.',
+  'Trabajo con particulares, comercios, hostelería, naves industriales e instaladores en la Comunidad de Madrid. Me encargo del proyecto y de su tramitación con el colegio, la distribuidora y el ayuntamiento, y te explico cada paso con claridad.',
 ];
 
 export const FORMACION = [
@@ -125,7 +125,7 @@ export const SEO = {
   inicio: {
     titulo: 'Proyectos eléctricos, ICT y licencias en Madrid | DCM',
     descripcion:
-      'Ingeniero colegiado: proyectos de baja y media tensión, ICT, fotovoltaica, licencias de actividad y certificados energéticos en Madrid y alrededores.',
+      'Ingeniero colegiado: proyectos de baja y media tensión, ICT, fotovoltaica, licencias de actividad y certificados energéticos en la Comunidad de Madrid.',
   },
   servicios: {
     titulo: 'Baja y media tensión, ICT y fotovoltaica | DCM',
@@ -145,7 +145,7 @@ export const SEO = {
   contacto: {
     titulo: 'Pide presupuesto para tu proyecto | DCM',
     descripcion:
-      'Cuéntame tu proyecto eléctrico, de ICT o de licencia de actividad. Trabajo en Madrid, Castilla y León y Castilla-La Mancha. Tel. 614 128 169.',
+      'Cuéntame tu proyecto eléctrico, de ICT o de licencia de actividad. Trabajo en toda la Comunidad de Madrid. Tel. 614 128 169.',
   },
   avisoLegal: {
     titulo: 'Aviso legal | DCM',
